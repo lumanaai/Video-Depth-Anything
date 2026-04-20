@@ -1,0 +1,11 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[project]
+name = "video-depth-anything"
+version = "0.1.0"
+description = "Video Depth Anything: Consistent Depth Estimation for Super-Long Videos"
+requires-python = ">=3.8"
+dependencies = []
+[tool.hatch.build]
+packages = ["video_depth_anything", "utils"]
